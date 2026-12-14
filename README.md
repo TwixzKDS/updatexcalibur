@@ -5,6 +5,7 @@ Official distribution and auto-update repository for **Excalibur Asset Spoofer**
 ## Repository Contents
 
 * `excalibur-spoofer.exe` — Latest compiled Windows binary.
+* `ExcaliburSpoofer.rbxm` — Latest Roblox Studio Plugin.
 * `Version.json` — Version metadata, download URL, and latest release changelog used by the built-in updater.
 
 ## Access & Support
