@@ -1,11 +1,13 @@
 {
-  "version": "1.0.0",
+  "latest_version": "1.0.0",
   "download_url": "https://raw.githubusercontent.com/TwixzKDS/updatexcalibur/main/excalibur-spoofer.exe",
-  "sha256": "",
+  "sha256": "58f3b5ada3b3aa328bb99a01eccdae33bf9b103ac41dd3570caff3f55b0e13be",
   "mandatory": false,
-  "changelog": [
-    "Added 50,000 daily token system with 24h cooldown for Free tier",
-    "Added token costs for Animations (5), Visuals (20), Meshes (40), and dynamic Sounds",
-    "Added self-update replacement flow without leaving duplicate binaries"
-  ]
+  "changelog": {
+    "1.0.0": [
+      "Added 50,000 daily token system with 24h cooldown for Free tier",
+      "Added token costs for Animations (5), Visuals (20), Meshes (40), and dynamic Sounds",
+      "Added self-update replacement flow with SHA-256 verification and no duplicate binaries"
+    ]
+  }
 }
