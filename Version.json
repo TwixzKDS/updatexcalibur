@@ -1,12 +1,16 @@
 {
-  "latest_version": "1.0.0",
+  "latest_version": "1.0.1",
   "download_url": "https://raw.githubusercontent.com/TwixzKDS/updatexcalibur/main/excalibur-spoofer.exe",
-  "sha256": "17D05313DBFFA3F1AECA58FB084E5E4E565112C2ECE4F54522947A4472F9C6F5",
+  "sha256": "SUBSTITUA_PELO_NOVO_SHA256_DO_EXE",
   "mandatory": false,
   "rbxm": {
-    "latest_version": "1.0.0",
+    "latest_version": "1.0.1",
     "download_url": "https://raw.githubusercontent.com/TwixzKDS/updatexcalibur/main/ExcaliburSpoofer.rbxm",
     "changelog": {
+      "1.0.1": [
+        "Migrated Roblox Studio bridge target from IPv4 address to localhost",
+        "Updated local connection handling for loopback consistency"
+      ],
       "1.0.0": [
         "Initial plugin release for Roblox Studio local HTTP bridge integration",
         "Added batch asset ID replacement support for meshes, animations, and sounds"
@@ -14,6 +18,10 @@
     }
   },
   "changelog": {
+    "1.0.1": [
+      "Migrated local HTTP bridge bind/client target from IPv4 to localhost",
+      "Rebuilt binary and recalculated SHA-256 checksum for replacement flow"
+    ],
     "1.0.0": [
       "Added 50,000 daily token system with 24h cooldown for Free tier",
       "Added token costs for Animations (5), Visuals (20), Meshes (40), and dynamic Sounds",
