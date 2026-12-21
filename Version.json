@@ -1,12 +1,17 @@
 {
-  "latest_version": "1.0.1",
+  "latest_version": "1.0.2",
   "download_url": "https://raw.githubusercontent.com/TwixzKDS/updatexcalibur/main/excalibur-spoofer.exe",
-  "sha256": "88603978814cef1832b10fc08d50f114d8b59b40a259e1d275a6864cfd0fc835",
+  "sha256": "177E6376BC3401BE7E7EE568E3C13C51DB3969F33AA6B76B237C3E7DE1FE0C18",
   "mandatory": false,
   "rbxm": {
-    "latest_version": "1.0.1",
+    "latest_version": "1.0.2",
     "download_url": "https://raw.githubusercontent.com/TwixzKDS/updatexcalibur/main/ExcaliburSpoofer.rbxm",
     "changelog": {
+      "1.0.2": [
+        "Added disabled Workspace.SpoofErrors report script grouped by asset category with IDs, reasons, and game.* paths",
+        "Auto-removes SpoofErrors when a batch finishes with zero failures",
+        "Added instancePaths collection and structured failure summary logging in the Studio bridge"
+      ],
       "1.0.1": [
         "Migrated Roblox Studio bridge target from IPv4 address to localhost",
         "Updated local connection handling for loopback consistency"
@@ -18,6 +23,13 @@
     }
   },
   "changelog": {
+    "1.0.2": [
+      "Added failure classification and persistent quarantine.json cache for 403, code 15, and unsupported XML/rbxmx errors",
+      "Quarantined assets are now skipped automatically on subsequent passes with zero token consumption",
+      "Added pre-upload animation payload validation to extract embedded binary data or skip pure XML/rbxmx payloads",
+      "Improved HTTP 429 handling with Retry-After support, bounded jitter backoff, and shared cooldown serialization",
+      "Added structured batch summary counts (uploaded, blocked_403, moderated_15, skipped_xml, rate_limited_pending)"
+    ],
     "1.0.1": [
       "Migrated local HTTP bridge bind/client target from IPv4 to localhost",
       "Rebuilt binary and recalculated SHA-256 checksum for replacement flow"
